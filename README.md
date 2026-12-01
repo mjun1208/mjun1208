@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=KIM%20MINJUN&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Game%20Programmer%20%C2%B7%20Client%20%26%20Server&descSize=18&descAlignY=56" width="100%" alt="KIM MINJUN" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=KIM%20MINJUN&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Game%20Programmer&descSize=20&descAlignY=56" width="100%" alt="KIM MINJUN" />
 
 ### 🛠 Tech Stack
 
