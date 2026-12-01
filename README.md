@@ -10,10 +10,10 @@
 
 | Period | Organization | Role |
 | :-- | :-: | :-- |
-| 2018.03 – 2021.01 | <img src="assets/sdhs.png" width="220" alt="Seoul Digitech High School" /> | Game Department |
-| 2020.11 – 2025.04 | <img src="assets/meerkatgames.png" width="220" alt="Meerkatgames" /> | Client Programmer |
-| 2025.04 – 2026.03 | <img src="assets/meerkatgames.png" width="220" alt="Meerkatgames" /> | Server Programmer |
-| 2026.03 – Present | <img src="assets/hal.png" width="220" alt="HAL東京" /> | ゲーム学科（2年制） |
+| 2018.03 – 2021.01 | <img src="assets/sdhs.png" width="220" alt="Seoul Digitech High School" /><br>**Seoul Digitech High School** | Game Department |
+| 2020.11 – 2025.04 | <img src="assets/meerkatgames.png" width="220" alt="Meerkatgames" /><br>**Meerkatgames** | Client Programmer |
+| 2025.04 – 2026.03 | <img src="assets/meerkatgames.png" width="220" alt="Meerkatgames" /><br>**Meerkatgames** | Server Programmer |
+| 2026.03 – Present | <img src="assets/hal.png" width="220" alt="HAL東京" /><br>**HAL東京** | ゲーム学科（2年制） |
 
 ### 📜 Certifications
 
